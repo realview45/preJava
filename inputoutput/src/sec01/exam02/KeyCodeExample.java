@@ -19,7 +19,6 @@ public class KeyCodeExample {       //read()
         keyCode = System.in.read();
         System.out.println("keyCode: " + keyCode);
         //k,enter 107,10 k 107
-
         //단점: 2개 이상의 키가 조합된 한글을 읽을 수 없습니다., 키보드로 입력된 내용을 통문자열로 읽을 수 없습니다.
     }
 }

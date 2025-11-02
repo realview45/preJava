@@ -12,5 +12,6 @@ public class QStopExample {
             }
         }
         System.out.println("종료합니다."); //q를 눌러 빠져나오면 콘솔에 출력해줍니다.
+
     }
 }
