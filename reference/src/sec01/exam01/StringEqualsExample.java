@@ -3,7 +3,6 @@ package sec01.exam01;
 
 public class StringEqualsExample {
     static void main(String[] args) {
-
 /*
 참조 타입
 기본 타입의 변수들이었는데 참조 타입과의 다른 점을 알아봅시다.
