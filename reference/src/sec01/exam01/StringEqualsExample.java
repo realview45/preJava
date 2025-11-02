@@ -183,4 +183,5 @@ hobby = null;
 hobby           ->         여행
 ↓                           ↓
 hobby-null                  X 쓰레기 객체(메모리에서 자동제거)
+
  */
