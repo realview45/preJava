@@ -31,10 +31,10 @@ public class RunStatementExample {
         자바 언어는 정수, 실수, 논리값을 저장하는 총 8개의 기본 타입을 제공합니다.
             정수 타입: byte, char, short, int, long
                 byte    1byte== 8bit    -2^7~(2^7-1)    -128~127
-                short   2byte   16bit   -2^15~(2^15-1)  -32,768~32,767
+                short   2byte   16bit   -2^15~(2^15-1)  -32768~32767
                 char    2byte   16bit   0~(2^16-1)      0~65,535(유니코드)
-                int     4byte   32bit   -2^31~(2^31-1)  -2,147,483,648~2,147,483,647
-                long    8byte   64bit   -2^63~(2^63-1)  -9,223,372,036,854,775,808~9,223,372,036,854,775,807
+                int     4byte   32bit   -2^31~(2^31-1)  -2147483648~2147483647
+                long    8byte   64bit   -2^63~(2^63-1)  -9223372036854775808L~9223372036854775807L
             int로 보통사용
 
                 char 타입
@@ -217,6 +217,7 @@ public class RunStatementExample {
             int value = Integer.parseInt(str);  //NumberFormatException 발생
             반대로 String.valueOf()메서드를 사용하면 기본 타입을 문자열로 변환할 수 있습니다.
             String str = String.valueOf(기본 타입);
+
          */
     }
 
